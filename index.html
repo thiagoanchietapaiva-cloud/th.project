@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BARBER OS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>BARBER OS</h1>
+    <p>Sistema da barbearia - V1</p>
+
+    <!-- PARTE 1: BARBEIROS -->
+    <div class="caixa">
+        <h2>1. Barbeiros</h2>
+        <input type="text" id="inputBarbeiro" placeholder="Nome do barbeiro">
+        <button id="btnAddBarbeiro">Adicionar</button>
+        <ul id="listaBarbeiros">
+            <!-- aqui vai aparecer os barbeiros -->
+        </ul>
+    </div>
+
+    <!-- PARTE 2: SERVIÇOS -->
+    <div class="caixa">
+        <h2>2. Serviços</h2>
+        <input type="text" id="inputServicoNome" placeholder="Ex: Corte">
+        <input type="number" id="inputServicoPreco" placeholder="Ex: 40">
+        <button id="btnAddServico">Adicionar Serviço</button>
+        <ul id="listaServicos">
+            <!-- aqui vai aparecer os serviços -->
+        </ul>
+    </div>
+
+    <!-- PARTE 3: CAIXA / VENDAS -->
+    <div class="caixa" id="caixa-vendas">
+        <h2>3. Caixa do Dia</h2>
+        <h3 id="totalCaixa">Total: R$ 0,00</h3>
+        <button onclick="fecharCaixa()" style="background:#ff4444; color:white;">Fechar Caixa / Zerar Dia</button>
+        <label>Escolha o barbeiro:</label>
+        <select id="selectBarbeiro"></select>
+
+        <label>Escolha o serviço:</label>
+        <select id="selectServico"></select>
+
+        <button id="btnVender">Lançar no Caixa</button>
+
+        <ul id="listaVendas">
+            <!-- aqui vai aparecer as vendas do dia -->
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
