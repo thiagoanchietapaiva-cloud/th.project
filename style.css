@@ -1,0 +1,57 @@
+/* Deixa tudo mais organizado */
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #121212; /* preto bem escuro, cor de barbearia */
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* centraliza tudo */
+}
+
+h1 {
+    color: #f5c542; /* dourado de barbearia */
+    margin-bottom: 0;
+}
+
+/* Cada caixinha do sistema */
+.caixa {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 12px; /* borda arredondada */
+    padding: 20px;
+    width: 100%;
+    max-width: 500px;
+    margin-top: 20px;
+}
+
+/* Todos os inputs e selects */
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: none;
+    background-color: #2a2a2a;
+    color: white;
+}
+
+/* Todos os botões */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: none;
+    background-color: #f5c542; /* dourado */
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ffda
