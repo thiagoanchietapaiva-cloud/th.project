@@ -1,0 +1,26 @@
+
+{
+  "name": "barbearia-perdigao",
+  "version": "1.0.0",
+  "description": "Sistema Barbearia Perdigão - Alex, Lenon, Loja",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:exe": "electron-builder --win --x64"
+  },
+  "build": {
+    "appId": "com.perdigao.barbearia",
+    "productName": "Barbearia Perdigão",
+    "win": { "target": "nsis", "icon": "icon.png" },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "Barbearia Perdigão"
+    }
+  },
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "electron-builder": "^24.9.1"
+  }
+}

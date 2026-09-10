@@ -1,0 +1,14 @@
+
+BARBEARIA PERDIGÃO - INSTALÁVEL
+
+1. Instale Node.js em nodejs.org
+2. Abra esta pasta no VS Code
+3. No terminal: npm install
+4. Para testar: npm start
+5. Para gerar o .EXE: npm run build:exe
+   -> Vai criar dist/Barbearia Perdigão Setup 1.0.0.exe
+
+Para editar nome/barbeiros, abra index.html e mude nas primeiras 20 linhas (CONFIG_FACIL)
+Ou edite o config.js
+
+O instalador já vem com nome "Barbearia Perdigão"
